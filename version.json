@@ -1,9 +1,9 @@
 {
-  "version": "1.42.211",
+  "version": "1.42.212",
   "notify": "1.42.211",
   "notes": "Badges are now called Achievements.",
-  "sha": "743863b49c73663184e806806da8ee6ecb2dabd6",
-  "at": "2026-11-28T21:32:25.553Z",
+  "sha": "1155db9832f3865c7ef92ab41de04f60a9bb479f",
+  "at": "2026-11-28T21:55:46.013Z",
   "capabilities": {
     "db": {
       "rules": [
