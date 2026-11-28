@@ -1,9 +1,9 @@
 {
-  "version": "1.42.212",
-  "notify": "1.42.211",
-  "notes": "Badges are now called Achievements.",
-  "sha": "1155db9832f3865c7ef92ab41de04f60a9bb479f",
-  "at": "2026-11-28T21:55:46.013Z",
+  "version": "1.42.213",
+  "notify": "1.42.213",
+  "notes": "A friend's profile now shows how many weeks they've been #1, and a tap shows them on a year grid.",
+  "sha": "ecf61082a38a3666d6019ba64decb01a6f440abd",
+  "at": "2026-11-28T21:58:38.924Z",
   "capabilities": {
     "db": {
       "rules": [
