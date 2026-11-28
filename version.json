@@ -1,9 +1,9 @@
 {
-  "version": "1.42.209",
+  "version": "1.42.210",
   "notify": "1.42.208",
   "notes": "Follow a badge's progress on Home: open it in Progress › XP › Badges and turn on Show on Home.",
-  "sha": "fd59df56babbc7052df3086752f39d1926e63eb6",
-  "at": "2026-11-28T17:36:22.160Z",
+  "sha": "4fbb765ccebda0d770512d2799158b60b5d25b3d",
+  "at": "2026-11-28T18:58:33.154Z",
   "capabilities": {
     "db": {
       "rules": [
