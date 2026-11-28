@@ -1,9 +1,9 @@
 {
-  "version": "1.42.210",
-  "notify": "1.42.208",
-  "notes": "Follow a badge's progress on Home: open it in Progress › XP › Badges and turn on Show on Home.",
-  "sha": "4fbb765ccebda0d770512d2799158b60b5d25b3d",
-  "at": "2026-11-28T18:58:33.154Z",
+  "version": "1.42.211",
+  "notify": "1.42.211",
+  "notes": "Badges are now called Achievements.",
+  "sha": "743863b49c73663184e806806da8ee6ecb2dabd6",
+  "at": "2026-11-28T21:32:25.553Z",
   "capabilities": {
     "db": {
       "rules": [
