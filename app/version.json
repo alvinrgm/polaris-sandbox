@@ -1,9 +1,9 @@
 {
-  "version": "1.42.217",
+  "version": "1.42.218",
   "notify": "1.42.213",
   "notes": "A friend's profile now shows how many weeks they've been #1, and a tap shows them on a year grid.",
-  "sha": "4b577184478d87cc2441e0a2b318f90c28dd692c",
-  "at": "2026-11-29T13:26:38.137Z",
+  "sha": "642fc0272af5beb121e52e3660fcd6447eb409bf",
+  "at": "2026-11-29T14:38:29.610Z",
   "capabilities": {
     "db": {
       "rules": [
