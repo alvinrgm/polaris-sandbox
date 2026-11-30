@@ -1,9 +1,9 @@
 {
-  "version": "1.42.225",
-  "notify": "1.42.223",
-  "notes": "Similar moves now share one weight history, so a lift saved under another name (like a rehab plan's scaption) picks up where you left off.",
-  "sha": "15a6c6f1253a55fec274d08799ceaa2d022cce8b",
-  "at": "2026-11-30T17:44:17.437Z",
+  "version": "1.42.226",
+  "notify": "1.42.226",
+  "notes": "When you open a past day to log, the top now says which day it saves to, with a one-tap \"Do it today instead\".",
+  "sha": "620468637b45543f70fcd31a49a41ea241378598",
+  "at": "2026-11-30T19:59:14.489Z",
   "capabilities": {
     "db": {
       "rules": [
