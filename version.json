@@ -1,9 +1,9 @@
 {
-  "version": "1.42.223",
+  "version": "1.42.224",
   "notify": "1.42.223",
   "notes": "Similar moves now share one weight history, so a lift saved under another name (like a rehab plan's scaption) picks up where you left off.",
-  "sha": "37b4a68759a87a271ecc7861dab3c3c03ca2ba6b",
-  "at": "2026-11-30T16:23:49.292Z",
+  "sha": "5bf7270b47fd7fa7b5943746f8ef3e8fd0e80be5",
+  "at": "2026-11-30T17:40:21.712Z",
   "capabilities": {
     "db": {
       "rules": [
