@@ -1,9 +1,9 @@
 {
-  "version": "1.42.226",
-  "notify": "1.42.226",
-  "notes": "When you open a past day to log, the top now says which day it saves to, with a one-tap \"Do it today instead\".",
-  "sha": "620468637b45543f70fcd31a49a41ea241378598",
-  "at": "2026-11-30T19:59:14.489Z",
+  "version": "1.42.227",
+  "notify": "1.42.227",
+  "notes": "A logged workout can now move to the day you did it: Workout done › Move to another day.",
+  "sha": "d434ee3df19b5cc927caf6a931269c0b4507673b",
+  "at": "2026-11-30T20:44:42.421Z",
   "capabilities": {
     "db": {
       "rules": [
