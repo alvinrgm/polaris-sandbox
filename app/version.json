@@ -1,9 +1,9 @@
 {
-  "version": "1.42.231",
+  "version": "1.42.232",
   "notify": "1.42.227",
   "notes": "A logged workout can now move to the day you did it: Workout done › Move to another day.",
-  "sha": "e55b496bfd419e339cf253503c98def599f2cbd6",
-  "at": "2026-12-01T00:29:40.127Z",
+  "sha": "03f7a97666e29458839e5a9d7f9fdfb99b339501",
+  "at": "2026-12-01T01:20:25.900Z",
   "capabilities": {
     "db": {
       "rules": [
