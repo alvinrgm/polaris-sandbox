@@ -1,9 +1,9 @@
 {
-  "version": "1.42.235",
-  "notify": "1.42.235",
-  "notes": "You can now make any training day the same as another: open the day on Plan, then More › Same lifts as another day.",
-  "sha": "06de274cac7a67238d5c0c297cb73722eba26088",
-  "at": "2026-12-01T01:40:02.364Z",
+  "version": "1.42.236",
+  "notify": "1.42.236",
+  "notes": "Train now always shows which day you're on, and asks when you did a missed workout before logging it.",
+  "sha": "e7bef98d370d9de2bb29281ea329ef07bc748d61",
+  "at": "2026-12-01T01:42:00.295Z",
   "capabilities": {
     "db": {
       "rules": [
