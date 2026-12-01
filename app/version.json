@@ -1,9 +1,9 @@
 {
-  "version": "1.42.234",
-  "notify": "1.42.234",
-  "notes": "Ask the coach for a workout for today and it can add one with a tap, without changing your plan.",
-  "sha": "54f329c18c3ed57f7d93a23aec911b39a9fd6841",
-  "at": "2026-12-01T01:27:47.349Z",
+  "version": "1.42.235",
+  "notify": "1.42.235",
+  "notes": "You can now make any training day the same as another: open the day on Plan, then More › Same lifts as another day.",
+  "sha": "06de274cac7a67238d5c0c297cb73722eba26088",
+  "at": "2026-12-01T01:40:02.364Z",
   "capabilities": {
     "db": {
       "rules": [
