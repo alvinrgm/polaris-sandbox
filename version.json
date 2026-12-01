@@ -1,9 +1,9 @@
 {
-  "version": "1.42.233",
-  "notify": "1.42.227",
-  "notes": "A logged workout can now move to the day you did it: Workout done › Move to another day.",
-  "sha": "f94f46fd33b9ebd6a6fbe3a44083607ae8093262",
-  "at": "2026-12-01T01:22:39.238Z",
+  "version": "1.42.234",
+  "notify": "1.42.234",
+  "notes": "Ask the coach for a workout for today and it can add one with a tap, without changing your plan.",
+  "sha": "54f329c18c3ed57f7d93a23aec911b39a9fd6841",
+  "at": "2026-12-01T01:27:47.349Z",
   "capabilities": {
     "db": {
       "rules": [
