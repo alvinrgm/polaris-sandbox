@@ -1,9 +1,9 @@
 {
-  "version": "1.42.269",
+  "version": "1.42.270",
   "notify": "1.42.236",
   "notes": "Train now always shows which day you're on, and asks when you did a missed workout before logging it.",
-  "sha": "9ca0a4c1675b54f5544500ab4009303dc7ec5d35",
-  "at": "2026-12-02T11:20:23.986Z",
+  "sha": "b43a58e03f95d9b6bc1a9fdbb8787a68e696e169",
+  "at": "2026-12-02T11:25:31.968Z",
   "capabilities": {
     "db": {
       "rules": [
