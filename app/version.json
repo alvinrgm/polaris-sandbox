@@ -1,9 +1,9 @@
 {
-  "version": "1.42.275",
+  "version": "1.42.276",
   "notify": "1.42.274",
   "notes": "Women now see a female body on Physio, the session and share cards, and their Feed posts.",
-  "sha": "87c02d14055b38c9072a023c40e3406c9c0bd448",
-  "at": "2026-12-03T07:33:05.379Z",
+  "sha": "c9c38ed1755d49c708d77f3c9fd0f636004c1951",
+  "at": "2026-12-03T12:59:30.546Z",
   "capabilities": {
     "db": {
       "rules": [
