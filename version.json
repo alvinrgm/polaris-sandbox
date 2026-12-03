@@ -1,9 +1,9 @@
 {
-  "version": "1.42.273",
-  "notify": "1.42.236",
-  "notes": "Train now always shows which day you're on, and asks when you did a missed workout before logging it.",
-  "sha": "03791651cce33d0990c214f171567edf76ab8f3c",
-  "at": "2026-12-02T19:26:24.390Z",
+  "version": "1.42.274",
+  "notify": "1.42.274",
+  "notes": "Women now see a female body on Physio, the session and share cards, and their Feed posts.",
+  "sha": "d4bab48809c70fc5c13ad4e9251507998efb82db",
+  "at": "2026-12-03T07:21:41.755Z",
   "capabilities": {
     "db": {
       "rules": [
