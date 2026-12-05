@@ -1,9 +1,9 @@
 {
-  "version": "1.42.290",
+  "version": "1.42.291",
   "notify": "1.42.290",
   "notes": "Setup is shorter: your goal, a few numbers, and days a week.",
-  "sha": "24345ed7803e14dec015a278008c416834384174",
-  "at": "2026-12-04T23:58:52.726Z",
+  "sha": "f8da6558da57614c9b3dae864ee88dabc8862ec0",
+  "at": "2026-12-05T00:10:15.959Z",
   "capabilities": {
     "db": {
       "rules": [
