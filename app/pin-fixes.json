@@ -88,5 +88,6 @@
   "155": "Fixed: the Train card's button says Start <day> until a set is in, and Add something is inside the session it opens.",
   "156": "Fixed: the Train card's title shows the day's whole name and wraps instead of cutting it.",
   "170": "Fixed: typing \"low row\" adds it as your own exercise with that name; it no longer turns into Seated cable row (gyms use the name for the plate-loaded machine too).",
-  "171": "Fixed: importing asks lb or kg every time, set to what the file says, and shows the heaviest set so a wrong unit is easy to spot. Weights already imported in the wrong unit: Remove this import under Settings › Data and privacy, then import the file again."
+  "171": "Fixed: importing asks lb or kg every time, set to what the file says, and shows the heaviest set so a wrong unit is easy to spot. Weights already imported in the wrong unit: Remove this import under Settings › Data and privacy, then import the file again.",
+  "172": "Fixed: tap a point on a lift's chart to see that workout's date, weight and reps; tap it again to hide it."
 }
