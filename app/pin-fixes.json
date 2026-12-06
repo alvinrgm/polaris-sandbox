@@ -86,5 +86,6 @@
   "149": "Fixed: an ache's ⋯ menu has Remove it (with Undo), so an abandoned ache can be deleted.",
   "153": "Fixed: demo videos play in the iPhone app through the polarisbody.com player, no more error.",
   "155": "Fixed: the Train card's button says Start <day> until a set is in, and Add something is inside the session it opens.",
-  "156": "Fixed: the Train card's title shows the day's whole name and wraps instead of cutting it."
+  "156": "Fixed: the Train card's title shows the day's whole name and wraps instead of cutting it.",
+  "171": "Fixed: importing asks lb or kg every time, set to what the file says, and shows the heaviest set so a wrong unit is easy to spot. Weights already imported in the wrong unit: Remove this import under Settings › Data and privacy, then import the file again."
 }

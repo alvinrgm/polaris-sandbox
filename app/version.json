@@ -1,9 +1,9 @@
 {
-  "version": "1.42.294",
-  "notify": "1.42.294",
-  "notes": "Timer beeps now play over your music or podcast instead of pausing it.",
-  "sha": "008eeb80cfb9b0163e163fda9705d1005a8e6be4",
-  "at": "2026-12-06T17:44:19.663Z",
+  "version": "1.42.295",
+  "notify": "1.42.295",
+  "notes": "Importing from Hevy or Strong now lets you pick lb or kg and shows your heaviest set before you import.",
+  "sha": "5413ec7e72c41e932dfd45aefef32cb0adbc6403",
+  "at": "2026-12-06T18:18:45.987Z",
   "capabilities": {
     "db": {
       "rules": [
