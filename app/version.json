@@ -1,9 +1,9 @@
 {
-  "version": "1.42.293",
-  "notify": "1.42.290",
-  "notes": "Setup is shorter: your goal, a few numbers, and days a week.",
-  "sha": "46c58b0eb80cadc4438317e515e62b1f34f92e5a",
-  "at": "2026-12-06T12:18:09.194Z",
+  "version": "1.42.294",
+  "notify": "1.42.294",
+  "notes": "Timer beeps now play over your music or podcast instead of pausing it.",
+  "sha": "008eeb80cfb9b0163e163fda9705d1005a8e6be4",
+  "at": "2026-12-06T17:44:19.663Z",
   "capabilities": {
     "db": {
       "rules": [
