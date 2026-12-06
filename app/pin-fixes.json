@@ -87,6 +87,7 @@
   "153": "Fixed: demo videos play in the iPhone app through the polarisbody.com player, no more error.",
   "155": "Fixed: the Train card's button says Start <day> until a set is in, and Add something is inside the session it opens.",
   "156": "Fixed: the Train card's title shows the day's whole name and wraps instead of cutting it.",
+  "165": "Fixed: Build my plan in the setup chat now shows the plan the coach proposed there (Push/Pull/Legs), not a rebuild from the setup answers.",
   "166": "Fixed: lb or kg now switches right on a lift's sheet, next to Start at, for every weight in the app.",
   "167": "Fixed: the 13-week plan sheet now ends in Change my plan (opens Plan) and Ask the coach.",
   "170": "Fixed: typing \"low row\" adds it as your own exercise with that name; it no longer turns into Seated cable row (gyms use the name for the plate-loaded machine too).",
