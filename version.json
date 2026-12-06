@@ -1,9 +1,9 @@
 {
-  "version": "1.42.297",
+  "version": "1.42.298",
   "notify": "1.42.295",
   "notes": "Importing from Hevy or Strong now lets you pick lb or kg and shows your heaviest set before you import.",
-  "sha": "03168f5b3089745544c1aa89beac942dcc8e9630",
-  "at": "2026-12-06T18:24:56.791Z",
+  "sha": "fb05356c6fa7bb68c2c813c2a7a91a323df9a010",
+  "at": "2026-12-06T18:27:55.629Z",
   "capabilities": {
     "db": {
       "rules": [
