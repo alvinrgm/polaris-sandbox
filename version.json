@@ -1,9 +1,9 @@
 {
-  "version": "1.42.313",
+  "version": "1.42.314",
   "notify": "1.42.307",
   "notes": "Timer beeps are always heard again.",
-  "sha": "dcc347e67ed1bbb2ac54778943b844ce80032238",
-  "at": "2026-12-07T18:52:18.515Z",
+  "sha": "cd93815ba0b29ed74e9463843e709dfec1b3d0e5",
+  "at": "2026-12-07T18:57:35.776Z",
   "capabilities": {
     "db": {
       "rules": [
