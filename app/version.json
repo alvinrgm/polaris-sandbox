@@ -1,9 +1,9 @@
 {
-  "version": "1.42.317",
-  "notify": "1.42.307",
-  "notes": "Timer beeps are always heard again.",
-  "sha": "5592a2a5eef703c340fc27f8f58d6ce1b91595cc",
-  "at": "2026-12-07T20:11:40.091Z",
+  "version": "1.42.318",
+  "notify": "1.42.318",
+  "notes": "Timer beeps now play over your music or podcast instead of pausing it (with your phone off silent).",
+  "sha": "83eb321137ae011e3969095b48644016badafb26",
+  "at": "2026-12-07T20:18:13.205Z",
   "capabilities": {
     "db": {
       "rules": [
