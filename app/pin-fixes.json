@@ -97,5 +97,6 @@
   "173": "A lift is only called stuck when the last workout felt hard; at Solid or easier it asks for one more rep.",
   "174": "Week shows a trash can to remove an exercise, not a bare minus sign.",
   "175": "A set that dropped off aims one below the set before it (9 · 8 · 7), not one above the drop.",
-  "176": "Pain check-ins and Physio name the ache in everyday words (Right forearm), not the anatomy name."
+  "176": "Pain check-ins and Physio name the ache in everyday words (Right forearm), not the anatomy name.",
+  "177": "Each lift's chart shows weight on top and reps per set below against your rep goal, says when to add weight, and a finger drag shows each workout and lights its row."
 }
