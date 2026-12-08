@@ -90,6 +90,7 @@
   "165": "Fixed: Build my plan in the setup chat now shows the plan the coach proposed there (Push/Pull/Legs), not a rebuild from the setup answers.",
   "166": "Fixed: lb or kg now switches right on a lift's sheet, next to Start at, for every weight in the app.",
   "167": "Fixed: the 13-week plan sheet now ends in Change my plan (opens Plan) and Ask the coach.",
+  "169": "Fixed: Log an activity's minutes and distance boxes start empty (no grey 45 / 3.1 that looked filled in), so tapping and typing works first time.",
   "170": "Fixed: typing \"low row\" adds it as your own exercise with that name; it no longer turns into Seated cable row (gyms use the name for the plate-loaded machine too).",
   "171": "Fixed: importing asks lb or kg every time, set to what the file says, and shows the heaviest set so a wrong unit is easy to spot. Weights already imported in the wrong unit: Remove this import under Settings › Data and privacy, then import the file again.",
   "172": "Fixed: tap a point on a lift's chart to see that workout's date, weight and reps; tap it again to hide it.",
