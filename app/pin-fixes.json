@@ -93,5 +93,6 @@
   "170": "Fixed: typing \"low row\" adds it as your own exercise with that name; it no longer turns into Seated cable row (gyms use the name for the plate-loaded machine too).",
   "171": "Fixed: importing asks lb or kg every time, set to what the file says, and shows the heaviest set so a wrong unit is easy to spot. Weights already imported in the wrong unit: Remove this import under Settings › Data and privacy, then import the file again.",
   "172": "Fixed: tap a point on a lift's chart to see that workout's date, weight and reps; tap it again to hide it.",
+  "174": "Week shows a trash can to remove an exercise, not a bare minus sign.",
   "176": "Pain check-ins and Physio name the ache in everyday words (Right forearm), not the anatomy name."
 }
