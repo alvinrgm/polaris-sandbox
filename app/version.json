@@ -1,9 +1,9 @@
 {
-  "version": "1.42.362",
+  "version": "1.42.363",
   "notify": "1.42.362",
   "notes": "Reopening Polaris within 2 hours brings you back to the screen you were on.",
-  "sha": "ad74e33bdf7a8da7f7e96eced1e97995ab149fa6",
-  "at": "2026-12-09T04:17:12.803Z",
+  "sha": "bc5b64b4c85b727fac35f2cac1fdbd7345e55ae0",
+  "at": "2026-12-09T04:22:34.422Z",
   "capabilities": {
     "db": {
       "rules": [
