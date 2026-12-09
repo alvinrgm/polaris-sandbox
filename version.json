@@ -1,9 +1,9 @@
 {
-  "version": "1.42.372",
-  "notify": "1.42.362",
-  "notes": "Reopening Polaris within 2 hours brings you back to the screen you were on.",
-  "sha": "9658e8085a07f2aff95bd11c397a266f810c0251",
-  "at": "2026-12-09T21:57:58.168Z",
+  "version": "1.42.373",
+  "notify": "1.42.373",
+  "notes": "Polaris Pro is here. Everyone gets 2 weeks of Pro free.",
+  "sha": "276654cdea0be1e4e99fb2b62bb911351d99740a",
+  "at": "2026-12-09T22:13:27.033Z",
   "capabilities": {
     "db": {
       "rules": [
