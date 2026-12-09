@@ -1,9 +1,9 @@
 {
-  "version": "1.42.354",
+  "version": "1.42.355",
   "notify": "1.42.318",
   "notes": "Timer beeps now play over your music or podcast instead of pausing it (with your phone off silent).",
-  "sha": "c4157fac2546da2a0dc712c4f8bfcc62286bd153",
-  "at": "2026-12-09T01:43:22.166Z",
+  "sha": "7f9a75283220e02ae7c85567201fc49ac52ec189",
+  "at": "2026-12-09T01:53:46.940Z",
   "capabilities": {
     "db": {
       "rules": [
