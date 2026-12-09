@@ -13,6 +13,10 @@
   var p = location.pathname, m;
   if ((m = p.match(/^\/s\/([A-Za-z0-9]{8})\/?$/))) location.replace("/app/?share=" + m[1].toUpperCase() + "&ref=share");
   else if ((m = p.match(/^\/@([A-Za-z0-9_]{3,20})\/?$/))) location.replace("/app/?u=" + m[1].toLowerCase() + "&ref=handle");
+  // Demo-creator links (12/8/26, docs/increments/demo-creator-link.md): polarisbody.com/d/<YouTube channel id> makes that
+  // creator the person's demo creator once they're in. utm_source=creator is on the address so first-touch attribution
+  // (the shim's captureAttribution runs before anything else reads the address) says which creator sent them.
+  else if ((m = p.match(/^\/d\/(UC[A-Za-z0-9_-]{22})\/?$/))) location.replace("/app/?demo=" + m[1] + "&utm_source=creator&utm_medium=creator&utm_content=" + m[1]);
   // Link-in-bio and caption links (11/23/26): polarisbody.com/ig, /tt, /yt, /x, /th open the home page tagged with the
   // platform, so the site's analytics and the app's first-touch attribution both see which profile sent the visit.
   // /ig/<post> (e.g. /tt/s05) also names the post. /dc is Discord and /f a friend's link (12/3/26, hand recruiting).
