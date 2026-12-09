@@ -1,9 +1,9 @@
 {
-  "version": "1.42.359",
+  "version": "1.42.360",
   "notify": "1.42.357",
   "notes": "Fixed the app sometimes showing zoomed out, with the tab bar in the middle of the screen.",
-  "sha": "07485ef02bc47a334924f0beb6e728417561a43a",
-  "at": "2026-12-09T03:42:57.834Z",
+  "sha": "623e2bfa46d3177e4ea68c53e8b239e2d9f2abd2",
+  "at": "2026-12-09T03:49:58.930Z",
   "capabilities": {
     "db": {
       "rules": [
