@@ -1,9 +1,9 @@
 {
-  "version": "1.42.356",
-  "notify": "1.42.356",
-  "notes": "The bottom tab bar no longer disappears after switching back to the app.",
-  "sha": "f576bb84750472d4efe0e2257b97c6691648a20c",
-  "at": "2026-12-09T02:12:28.978Z",
+  "version": "1.42.357",
+  "notify": "1.42.357",
+  "notes": "Fixed the app sometimes showing zoomed out, with the tab bar in the middle of the screen.",
+  "sha": "7be714164aad2ac0d996f5891e9bce07960f2b34",
+  "at": "2026-12-09T02:24:51.171Z",
   "capabilities": {
     "db": {
       "rules": [
