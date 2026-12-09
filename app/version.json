@@ -1,9 +1,9 @@
 {
-  "version": "1.42.361",
-  "notify": "1.42.361",
-  "notes": "Train's Today now takes you back into the workout you were logging after a look at Progress or Plan.",
-  "sha": "0bf08b6bceae8df3b3e358749bd7bb2a74237551",
-  "at": "2026-12-09T03:59:12.032Z",
+  "version": "1.42.362",
+  "notify": "1.42.362",
+  "notes": "Reopening Polaris within 2 hours brings you back to the screen you were on.",
+  "sha": "ad74e33bdf7a8da7f7e96eced1e97995ab149fa6",
+  "at": "2026-12-09T04:17:12.803Z",
   "capabilities": {
     "db": {
       "rules": [
