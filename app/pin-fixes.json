@@ -98,5 +98,9 @@
   "174": "Week shows a trash can to remove an exercise, not a bare minus sign.",
   "175": "A set that dropped off aims one below the set before it (9 · 8 · 7), not one above the drop.",
   "176": "Pain check-ins and Physio name the ache in everyday words (Right forearm), not the anatomy name.",
-  "177": "Each lift's chart shows weight on top and reps per set below against your rep goal, says when to add weight, and a finger drag shows each workout and lights its row."
+  "177": "Each lift's chart shows weight on top and reps per set below against your rep goal, says when to add weight, and a finger drag shows each workout and lights its row.",
+  "178": "The coach's banner and hint move out of the way while the keyboard is up, so the message box stays in view.",
+  "179": "When the coach suggests a plan change, the card lists and saves only the days whose lifts really change, and your own sets, start weight and notes stay as they were.",
+  "180": "A lift's chart marks with an up arrow the workouts where you earned more weight, and only when your plan isn't holding the weight that week.",
+  "181": "You can set your own rep range for any lift (Week, tap the lift, Reps, Own, from 1 to 30). The chart, weight targets and coach use your range."
 }
