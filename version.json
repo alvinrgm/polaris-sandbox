@@ -1,9 +1,9 @@
 {
-  "version": "1.42.377",
+  "version": "1.42.378",
   "notify": "1.42.373",
   "notes": "Polaris Pro is here. Everyone gets 2 weeks of Pro free.",
-  "sha": "f3d05024932f88221f3ad3b95b4d257baf18c819",
-  "at": "2026-12-10T02:16:28.681Z",
+  "sha": "b39e98da5cc9ea48af8441ddeccb01b3ef11ff85",
+  "at": "2026-12-10T02:23:44.667Z",
   "capabilities": {
     "db": {
       "rules": [
