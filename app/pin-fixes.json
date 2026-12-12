@@ -102,5 +102,9 @@
   "178": "The coach's banner and hint move out of the way while the keyboard is up, so the message box stays in view.",
   "179": "When the coach suggests a plan change, the card lists and saves only the days whose lifts really change, and your own sets, start weight and notes stay as they were.",
   "180": "A lift's chart marks with an up arrow the workouts where you earned more weight, and only when your plan isn't holding the weight that week.",
-  "181": "You can set your own rep range for any lift (Week, tap the lift, Reps, Own, from 1 to 30). The chart, weight targets and coach use your range."
+  "181": "You can set your own rep range for any lift (Week, tap the lift, Reps, Own, from 1 to 30). The chart, weight targets and coach use your range.",
+  "182": "Share sends the picture alone again, so Instagram shows up in the iPhone share sheet. Copy link still copies the link.",
+  "183": "A weight you set for a lift in Week is the weight Train gives you next workout. Light lifts go up by a half step (2.5 lb or 1.25 kg).",
+  "184": "The ⋯ menu on a Train exercise now has Edit in plan, which opens the same lift editor as Week.",
+  "185": "Working as planned: the weight goes up once every working set hits the top of the range, unless you marked the effort 9 or 10. No effort marked counts as fine."
 }
